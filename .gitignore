@@ -1,5 +1,8 @@
 **/*.tfvars
 **/.terraform/*
 */.terraform
+project01/.terraform/*
+project02/.terraform/*
+project03/.terraform/*
 **/*.tfstate
 **/*.tfstate.*

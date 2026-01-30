@@ -12,3 +12,4 @@ variable "ssh_public_key_location" {}
 variable "instance_type" {}
 
 
+
